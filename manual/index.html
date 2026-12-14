@@ -4,6 +4,8 @@
 <meta name="theme-color" content="#FFFDF9">
 <link rel="icon" href="../favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Josefin+Sans:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Bodoni+Moda:ital,wght@0,500;0,700;1,500;1,700&display=swap">
+
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;0,800;1,500&family=Josefin+Sans:wght@300;400;600&display=swap">
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Caveat:wght@600;700&display=swap">
@@ -575,6 +577,28 @@ ul.bl li::before{content:"";position:absolute;left:1px;top:.72em;width:7px;heigh
 .day-m ul.bl li::before{background:var(--pink-d)}
 details .body ul.bl{font-size:14.5px}
 
+/* ===== cover (final) ===== */
+.cvS{display:block;max-width:500px;margin:0 auto;background:#F6EFE3;border-radius:4px;padding:16px 18px 0;position:relative;overflow:hidden;min-height:680px;box-shadow:0 14px 30px rgba(107,74,58,.18);text-align:center}
+.cvS::before{display:none}
+.cvS .s-burst{position:absolute;left:50%;top:330px;width:700px;height:700px;margin:-350px 0 0 -350px;background:repeating-conic-gradient(from 0deg,rgba(242,201,193,.55) 0 7deg,transparent 7deg 14deg);border-radius:50%}
+.cvS .s-mast{position:relative;border-bottom:2px solid var(--brown);padding-bottom:4px}
+.cvS .s-mast span{display:block;font-family:'Bodoni Moda',serif;font-weight:700;font-size:clamp(64px,22vw,104px);line-height:1;color:var(--brown)}
+.cvS .s-issue{position:relative;margin:8px 0 0;font-family:'Josefin Sans',sans-serif;font-size:9.5px;letter-spacing:.2em;color:var(--brown)}
+.cvS .s-issue i{font-style:normal;margin:0 4px}
+.cvS .s-art{position:relative;height:330px;margin:12px auto 0;max-width:340px}
+.cvS .s-sage{position:absolute;left:50%;top:48%;width:270px;height:270px;margin:-135px 0 0 -100px;border-radius:50%;background:var(--sage)}
+.cvS .bt1{position:absolute;left:50%;margin-left:-20px;bottom:0;height:318px;width:auto;transform:rotate(4deg);filter:drop-shadow(0 16px 14px rgba(77,57,47,.32))}
+.cvS .s-photo{position:absolute;left:0;top:14px;width:132px;height:166px;transform:rotate(-4deg)}
+.cvS .s-photo img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:cover;object-position:50% 22%;border-radius:12px 18px 10px 16px/16px 10px 18px 12px}
+.cvS .s-photo::after{content:"";position:absolute;inset:0;border:3px solid var(--brown);border-radius:16px 22px 14px 20px/20px 14px 22px 16px;filter:url(#wobble);pointer-events:none}
+.cvS .s-girl{position:absolute;left:6px;bottom:0;height:150px;width:auto}
+.cvS .s-title{position:relative;margin:4px 0 0;color:var(--brown);font-family:'Bodoni Moda',serif;display:flex;align-items:flex-end;justify-content:center;gap:10px;line-height:.9}
+.cvS .s-3{font-size:clamp(88px,28vw,130px);font-weight:700;font-style:italic;color:#FFFDF9;text-shadow:3px 3px 0 var(--brown)}
+.cvS .s-d{font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:clamp(22px,7vw,32px);letter-spacing:.08em;line-height:1.15;padding-bottom:10px}
+.cvS .s-by{position:relative;margin:2px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:26px;color:var(--brown)}
+.cvS .s-strip{position:relative;margin:14px -18px 0;padding:12px 0;background:#5E7554;color:#fff;font-family:'Josefin Sans','Zen Maru Gothic',sans-serif;font-size:11px;font-weight:600;letter-spacing:.4em;display:flex;justify-content:center;gap:12px}
+.cvS .s-strip i{font-style:normal}
+.cvS .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
 <filter id="crayon" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="9" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1.9 0 0 0 1.85" result="ga"/><feComposite in="d" in2="ga" operator="in"/></filter>
@@ -600,24 +624,25 @@ details .body ul.bl{font-size:14.5px}
   <div class="blob" style="width:760px;height:760px;right:-260px;top:-240px;background:var(--sage-t)"></div>
   <div class="blob" style="width:520px;height:520px;left:-220px;bottom:-180px;background:var(--pink-t)"></div>
   <div class="in">
-    <div class="cover cover3">
-      <span class="c3-tape" aria-hidden="true"></span>
-      <p class="c3-top">うさしほの <span>Fasting Manual</span></p>
-      <div class="c3-art"><span class="c3-sun"></span>
-        <div class="c3-deco d1"><svg class="ill" style="aspect-ratio:200/260" aria-hidden="true"><use href="#sprig" width="100%" height="100%"/></svg></div>
-        <div class="c3-deco d2"><svg class="ill" style="aspect-ratio:100/100" aria-hidden="true"><use href="#citrus" width="100%" height="100%"/></svg></div>
-        <div class="c3-deco d3"><svg class="ill" style="aspect-ratio:48/48" aria-hidden="true"><use href="#spark" width="100%" height="100%"/></svg></div>
-        <img class="bt1" src="img/bottle.png" alt="MANA酵素のボトル" width="212" height="1000"><img class="bt2" src="img/box.png" alt="MANA酵素の化粧箱" width="219" height="1000">
-      </div>
-      <h1 class="c3-title"><span>3 DAYS</span><span>FASTING</span><span class="sr">（MANA酵素2本で、3日間ファスティング）</span></h1>
-      <p class="c3-by">by MANA</p>
-      <p class="c3-ja">MANA酵素2本で、3日間ファスティング<br>準備・断食・回復の9日間ガイド</p>
-    </div>
-    <div class="page intro">
+    <div class="cover cvS cvS-T">
+  <div class="s-burst" aria-hidden="true"></div>
+  <div class="s-mast"><span>Fasting</span></div>
+  <p class="s-issue">うさしほの 9日間ガイド <i>—</i> MANA酵素と過ごす3日間</p>
+  <div class="s-art">
+    <span class="s-sage" aria-hidden="true"></span>
+    <div class="s-photo"><img src="img/supervisor.jpg" alt="うさしほのポートレート" width="800" height="1000"></div>
+    <img class="s-girl" src="img/juggle.png" alt="" width="371" height="560">
+    <img class="bt1" src="img/bottle.png" alt="MANA酵素のボトル" width="212" height="1000">
+  </div>
+  <h1 class="s-title"><span class="sr">3 DAYS FASTING by MANA（MANA酵素と過ごす、準備・断食・回復の9日間ガイド）</span><span class="s-3">3</span><span class="s-d">DAYS<br>FASTING</span></h1>
+  <p class="s-by">by MANA</p>
+  <div class="s-strip"><span>準備</span><i>·</i><span>断食</span><i>·</i><span>回復</span></div>
+</div>
+<div class="page intro">
       <p class="eyebrow">Introduction</p>
       <h2 class="intro-h">はじめに</h2>
       <p class="lead">これを見ながら進められるように、準備から回復までの9日間をまとめました。<br class="sp">スワイプ、タップ、チェックをしながら進めてください。</p>
-      <div class="facts"><span>1本500ml × 2本 ＝ 1,000ml</span><span>準備3日＋断食3日＋回復3日</span><span>初めてさん向け</span></div>
+      <div class="facts"><span>1本500ml × 2本＋予備1本</span><span>準備3日＋断食3日＋回復3日</span><span>初めてさん向け</span></div>
       <ul class="howto"><li><b>1</b>横にスワイプ</li><li><b>2</b>タップでチェック</li><li><b>3</b>「できた」を押す</li></ul>
       <div class="cta"><a class="btn" href="#flow">9日間をのぞく</a><a class="btn ghost" href="#qa">Q&amp;Aを見る</a></div>
       <p class="hero-warn">体調に合わせて、無理せず進めてください。<br class="sp">持病・服薬中・妊娠授乳中の方は、始める前に<a href="#safety">「安全のために」</a>を読んで、医師に相談してください。</p>
