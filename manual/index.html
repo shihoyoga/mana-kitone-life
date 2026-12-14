@@ -564,6 +564,17 @@ section{scroll-margin-top:60px}
 .col-table tr.hi th,.col-table tr.hi td{background:#F9EDE9}
 .col-table tr:last-child th,.col-table tr:last-child td{border-bottom:0}
 
+/* ---- 箇条書き ---- */
+ul.bl{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+ul.bl li{position:relative;padding-left:16px;line-height:1.75}
+ul.bl li::before{content:"";position:absolute;left:1px;top:.72em;width:7px;height:7px;border-radius:50% 46% 54% 48%;background:var(--pink)}
+.qa-list .a ul.bl li::before,.rec-panel ul.bl li::before{background:var(--sage-deep)}
+.rule .b ul.bl li::before{background:#fff}
+.rule .b ul.bl{gap:3px}
+.basics>ul.bl{background:var(--pink-t);border-radius:24px 18px 26px 20px;padding:12px 14px;font-size:14.5px}
+.day-m ul.bl li::before{background:var(--pink-d)}
+details .body ul.bl{font-size:14.5px}
+
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
 <filter id="crayon" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="9" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1.9 0 0 0 1.85" result="ga"/><feComposite in="d" in2="ga" operator="in"/></filter>
@@ -574,14 +585,14 @@ section{scroll-margin-top:60px}
   <div class="bar-in">
     <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="もくじを開く"><span></span></button>
     <nav class="chips" id="chips" aria-label="セクション"></nav>
-    <button class="pill" id="pill" aria-label="のこりのMANA酵素。タップでプラン表示"><span>のこり</span><b id="pillMl">1000</b><span>ml</span></button>
+    <button class="pill" id="pill" aria-label="のこりのMANA酵素。タップでプラン表示"><span>のこり</span><b id="pillMl">1050</b><span>ml</span></button>
   </div>
 <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
 </header>
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-label="もくじ" aria-hidden="true">
   <div class="drawer-top"><h2>Contents</h2><button class="burger" id="burger2" aria-expanded="true" aria-label="閉じる"><span></span></button></div>
-  <div class="mini"><span>MANA酵素 のこり</span><b><span id="drawerMl">1000</span> ml</b><span id="drawerDays">0 / 9 日 完了</span></div>
+  <div class="mini"><span>MANA酵素 のこり</span><b><span id="drawerMl">1050</span> ml</b><span id="drawerDays">0 / 9 日 完了</span></div>
   <ul id="drawerList"></ul>
   <p class="note">チェックやメモは、このスマホ（ブラウザ）の中だけに保存されます。</p>
 </aside>
@@ -630,17 +641,17 @@ section{scroll-margin-top:60px}
   <div class="mana-grid">
     <div class="car photo-car" data-car>
       <div class="track" tabindex="0" aria-label="MANA酵素の写真">
-        <figure><div class="mat"><img src="img/bottle.png" alt="MANA酵素のボトル" width="212" height="1000"></div><figcaption>ボトル　濃い茶色の液体です</figcaption></figure>
-        <figure><div class="mat"><img src="img/box.png" alt="MANA酵素の箱" width="219" height="1000"></div><figcaption>化粧箱　野菜やハーブのモチーフ</figcaption></figure>
-        <figure><div class="mat"><img class="cup" src="img/cup.png" alt="カップに入れたMANA酵素の原液。濃い茶色" width="369" height="419"></div><figcaption>原液の色　水で割って飲みます</figcaption></figure>
+        <figure><div class="mat"><img src="img/bottle.png" alt="MANA酵素のボトル" width="212" height="1000"></div></figure>
+        <figure><div class="mat"><img src="img/box.png" alt="MANA酵素の箱" width="219" height="1000"></div></figure>
+        <figure><div class="mat"><img class="cup" src="img/cup.png" alt="カップに入れたMANA酵素の原液。濃い茶色" width="369" height="419"></div></figure>
       </div>
       <div class="car-ui"><button class="car-btn prev" aria-label="前の写真">‹</button><div class="dots"></div><button class="car-btn next" aria-label="次の写真">›</button></div>
     </div>
     <div class="basics">
-      <p class="lead">ファスティングライフの酵素ドリンク。<b>濃縮タイプなので、必ず水で割って</b>ちびちび飲みます。<br class="sp">断食中はこれだけでミネラルや栄養を補いながら過ごせます。</p>
-      <p class="lead">約60種類の野草・野菜・果物を、50種類の乳酸菌や酵母でじっくり発酵・熟成させた酵素飲料。<br class="sp">1年以上の熟成発酵です。<br class="sp">原料は、無農薬・自然栽培を中心とした野草・野菜・果物で、パパイヤを発酵させたエキスも入っています。<br class="sp">マグネシウム、L-カルニチン、MSMも配合。<br class="sp">味は、プルーンのような、まろやかでコクのある風味。</p>
-      <details><summary>どれくらい飲むの？</summary><div class="body"><p>断食中は <b>1日330ml</b>（メーカーの目安）。<br class="sp">水で割って、合計2L前後にしてこまめに飲みます。<br class="sp">準備期と回復期にも飲みたい場合は、15〜30mlを5〜6倍の水で割ります。<br class="sp">その分は、追加で必要です。</p></div></details>
-      <details><summary>原材料と栄養成分は？</summary><div class="body"><p><b>内容量</b>　1本500ml</p><p><b>名称</b>　発酵飲料</p><p><b>原材料名</b>　糖類（蔗糖（国内製造）、黒糖、オリゴ糖）、野草類（ドクダミ、オオバコ、ハトムギ、ヨモギ、スギナ ほか）、果物類（パパイヤ、パイナップル、リンゴ、レモン）、野菜類（キャベツ、ブロッコリー、大根、人参 ほか）、MSM、L-カルニチン、昆布エキス、海藻カルシウム／塩化マグネシウム</p><p><b>100mlあたり</b>　エネルギー218kcal／たんぱく質0.4g／脂質0g／炭水化物54.1g／食塩相当量0.0907g／マグネシウム100mg／亜鉛5mg／L-カルニチン250mg／ビタミンD 75μg（3,000IU）／MSM454mg</p><p>糖類を含むので、原液では飲まず、水で割ってください。<br class="sp">保存は、直射日光・高温多湿を避けて、冷暗所で。</p><p class="note">※原材料の全リストは、お手元の容器の表示で確認してください。</p></div></details>
+      <ul class="bl"><li>ファスティング向けの酵素ドリンク</li><li>濃縮タイプ。必ず水で割って、ちびちび飲む</li><li>断食中は、これだけでミネラルや栄養を補える</li></ul>
+      <ul class="bl"><li>約60種類の野草・野菜・果物を、50種類の乳酸菌や酵母でじっくり発酵・熟成</li><li>1年以上の熟成発酵</li><li>原料は、無農薬・自然栽培を中心とした野草・野菜・果物</li><li>パパイヤを発酵させたエキスも配合</li><li>マグネシウム、L-カルニチン、MSMも配合</li><li>味は、プルーンのような、まろやかでコクのある風味</li></ul>
+      <details><summary>どれくらい飲むの？</summary><div class="body"><ul class="bl"><li>準備期：1日20〜30ml</li><li>断食期：1日<b>300ml</b>（330mlまで増やしてOK）</li><li>回復期：1日20〜30ml</li><li>水で5〜6倍に割って、こまめに飲む</li><li>断食のあとも、毎日20〜30mlをちびちび飲むのがおすすめ</li><li>なくならないよう、余分に購入しておくと安心</li></ul></div></details>
+      <details><summary>原材料と栄養成分は？</summary><div class="body"><p><b>内容量</b>　1本500ml</p><p><b>名称</b>　発酵飲料</p><p><b>原材料名</b>　糖類（蔗糖（国内製造）、黒糖、オリゴ糖）、野草類（ドクダミ、オオバコ、ハトムギ、ヨモギ、スギナ ほか）、果物類（パパイヤ、パイナップル、リンゴ、レモン）、野菜類（キャベツ、ブロッコリー、大根、人参 ほか）、MSM、L-カルニチン、昆布エキス、海藻カルシウム／塩化マグネシウム</p><p><b>100mlあたり</b>　エネルギー218kcal／たんぱく質0.4g／脂質0g／炭水化物54.1g／食塩相当量0.0907g／マグネシウム100mg／亜鉛5mg／L-カルニチン250mg／ビタミンD 75μg（3,000IU）／MSM454mg</p><p><ul class="bl"><li>糖類を含むため、原液では飲まず、水で割る</li><li>保存は、直射日光・高温多湿を避けて、冷暗所で</li></ul><p class="note">※原材料の全リストは、お手元の容器の表示で確認してください。</p></div></details>
     </div>
   </div>
 <div class="folio" aria-hidden="true"></div></div>
@@ -651,16 +662,16 @@ section{scroll-margin-top:60px}
   <div class="deco fl-tw hide-m" style="right:6%;top:96px;width:34px"><svg class="ill" style="aspect-ratio:48/48" aria-hidden="true"><use href="#spark" width="100%" height="100%"/></svg></div>
   <div class="deco fl-bob hide-m" style="left:2%;bottom:60px;width:60px"><svg class="ill" style="aspect-ratio:80/102" aria-hidden="true"><use href="#ornament" width="100%" height="100%"/></svg></div>
   <div class="in">
-  <div class="sec-head chap"><div class="chap-no" aria-hidden="true"><small>Chapter</small><b>2</b></div><div class="chap-tx"><span class="eyebrow">2 Bottles Plan</span><h2>2本の<span class="ul">使い切りプラン<svg class="uline" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 9 C40 2 80 15 120 8 S190 3 236 9" pathLength="1"/></svg></span></h2><p>1,000mlは、断食期の3日間（1日330ml）に使うプランです。<br class="sp">下のカルーセルで「できた」をタップすると、タンクが減っていきます。</p></div></div>
+  <div class="sec-head chap"><div class="chap-no" aria-hidden="true"><small>Chapter</small><b>2</b></div><div class="chap-tx"><span class="eyebrow">2 Bottles Plan</span><h2>2本＋<span class="ul">予備のプラン<svg class="uline" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 9 C40 2 80 15 120 8 S190 3 236 9" pathLength="1"/></svg></span></h2><p>準備期・回復期は1日20〜30ml、断食期は1日300ml。<br class="sp">合計は約1,050mlです。<br class="sp">下のカルーセルで「できた」をタップすると、タンクが減っていきます。</p></div></div>
   <div class="meter card" role="group" aria-label="MANA酵素の残量">
-    <div class="meter-top"><b id="meterMl">1000</b><span>ml のこり ／ 1,000ml</span></div>
+    <div class="meter-top"><b id="meterMl">1050</b><span>ml のこり ／ 1,050ml</span></div>
     <div class="tank" id="tank" aria-hidden="true"></div>
     <div class="legend">
-      <div><h3><i style="background:var(--terra-soft)"></i>準備期 3日</h3><b>0 ml</b><p>MANAは飲みません。<br class="sp">食事でととのえます。</p></div>
-      <div><h3><i style="background:var(--terra)"></i>断食期 3日</h3><b>990 ml</b><p>1日330ml＋水で、合計2Lに。</p></div>
-      <div><h3><i style="background:var(--sage-deep)"></i>回復期 3日</h3><b>10 ml</b><p>のこりを、スッキリ大根のあとに。</p></div>
+      <div><h3><i style="background:var(--terra-soft)"></i>準備期 3日</h3><b>60〜90 ml</b><p>1日20〜30ml</p></div>
+      <div><h3><i style="background:var(--terra)"></i>断食期 3日</h3><b>900〜990 ml</b><p>1日300ml（330mlまで増やしてOK）</p></div>
+      <div><h3><i style="background:var(--sage-deep)"></i>回復期 3日</h3><b>60〜90 ml</b><p>1日20〜30ml</p></div>
     </div>
-    <p class="note">※準備期・回復期にもMANAを飲みたい方は、追加の本数が必要です（1日15〜30ml）。<br class="sp">体格が大きい方・男性は、多めに必要な場合があります。<br class="sp">足りなさそうな場合は、早めにうさしほへご連絡ください。</p>
+    <p class="note">※2本（1,000ml）だと、少し足りません。<br class="sp">断食中に量を増やしたくなる場合もあるため、計画的に、余分に1本用意しておくと安心です。</p>
   </div>
 <div class="folio" aria-hidden="true"></div></div>
 </section>
@@ -677,7 +688,7 @@ section{scroll-margin-top:60px}
   <div class="car" data-car id="dayCar"><div class="track" tabindex="0" aria-label="9日間のカード"></div>
     <div class="car-ui"><button class="car-btn prev" aria-label="前の日">‹</button><div class="dots"></div><button class="car-btn next" aria-label="次の日">›</button></div>
   </div>
-  <div class="finish" id="finish"><img src="img/dancer.png" alt="" width="255" height="560"><div><h3>9日間おつかれさま！</h3><p>よくがんばりました。<br class="sp">体と心の変化を、下の記録シートに残しましょう。</p></div></div>
+  <div class="finish" id="finish"><img src="img/dancer.png" alt="" width="255" height="560"><div><h3>9日間おつかれさま！</h3><p>よくがんばりました。<br class="sp">体と心の変化を、下の記録シートに残しましょう。<br class="sp">断食のあとも、毎日20〜30mlの習慣を続けましょう。</p></div></div>
 <div class="folio" aria-hidden="true"></div></div>
 </section>
 
@@ -732,7 +743,7 @@ section{scroll-margin-top:60px}
       <h3 class="sub-h">MANA水のつくり方</h3>
       <ol class="steps">
         <li><div>2Lのお水（500ml×4本でもOK）を、少し飲んで<b>スペースをつくる</b>。</div></li>
-        <li><div>MANA酵素を<b>330ml</b>量って入れる。</div></li>
+        <li><div>MANA酵素を<b>300ml</b>量って入れる（330mlまで増やしてOK）。</div></li>
         <li><div>水が<b>約1.7L</b>のこっていれば、ぴったり<b>2L</b>のMANA水に。</div></li>
         <li><div>15分に1回ちびちび。<br class="sp">せめて<b>1時間に1回</b>。<br class="sp">2時間あくと低血糖のリスクが。</div></li>
       </ol>
@@ -759,9 +770,9 @@ section{scroll-margin-top:60px}
   </div>
   <div class="sp"></div>
   <div class="basics">
-    <details><summary>めまい・冷や汗…低血糖かも？</summary><div class="body"><p>手の震え、冷え、汗、ふらつきが出たら、すぐ対処してください。</p><p>① MANAを原液で少し飲む　② すりおろしりんごなど、消化のいい果物を少し。</p><p>低血糖になりやすいのは、断食1〜2日目（とくに夜）と、回復1日目の食後。</p></div></details>
-    <details><summary>頭痛・だるさが出たら</summary><div class="body"><p>低ナトリウムで起きやすい症状です。<br class="sp">梅干しや天然塩を少しなめてください。<br class="sp">ブラックソルトもおすすめです（ゆで卵のような味）。</p></div></details>
-    <details><summary>空腹がつらい時は</summary><div class="body"><p>白湯、ハーブティー、MANA水を少しずつ。<br class="sp">お腹が鳴っても、慌てなくて大丈夫です。<br class="sp">少し休んで、様子を見てください。</p></div></details>
+    <details><summary>めまい・冷や汗…低血糖かも？</summary><div class="body"><ul class="bl"><li>手の震え、冷え、汗、ふらつきが出たら、すぐ対処</li><li>① MANAを原液で少し飲む</li><li>② すりおろしりんごなど、消化のいい果物を少し</li><li>低血糖になりやすいのは、断食1〜2日目（とくに夜）と、回復1日目の食後</li></ul></div></details>
+    <details><summary>頭痛・だるさが出たら</summary><div class="body"><ul class="bl"><li>低ナトリウムで起きやすい症状</li><li>梅干しや天然塩を少しなめる</li><li>ブラックソルトもおすすめ（ゆで卵のような味）</li></ul></div></details>
+    <details><summary>空腹がつらい時は</summary><div class="body"><ul class="bl"><li>白湯、ハーブティー、MANA水を少しずつ</li><li>お腹が鳴っても、慌てなくて大丈夫</li><li>少し休んで、様子を見る</li></ul></div></details>
   </div>
 <div class="folio" aria-hidden="true"></div></div>
 </section>
@@ -786,14 +797,19 @@ section{scroll-margin-top:60px}
       <label class="chk"><input type="checkbox" data-ck="dk4"><span>お味噌 少し／水 2L</span></label>
       <p class="note" style="margin-top:6px">鍋に水・昆布・大根を入れて、弱火で約40分。<br class="sp">梅干しがなければ、お酢・レモン・ゆずでもOK。</p>
       <div class="eat" aria-label="食べる順番"><span>①煮汁</span><i>→</i><span>②梅</span><i>→</i><span>③大根</span></div>
-      <p class="note" style="margin-top:10px">煮汁で胃腸を温めて、梅と大根をゆっくり。<br class="sp">消化にやさしい、回復食の最初の一品です。<br class="sp">40分以上かけて、ゆっくり食べます。<br class="sp">食べたあと1時間以内に、のこりのMANAを少し飲みます。</p>
+      <p class="note" style="margin-top:10px">煮汁で胃腸を温めて、梅と大根をゆっくり。<br class="sp">消化にやさしい、回復食の最初の一品です。<br class="sp">40分以上かけて、ゆっくり食べます。<br class="sp">食べたあと1時間以内に、MANAを20〜30ml（水で割って）飲みます。</p>
     </div>
   </div>
   <div class="sp"></div>
   <div class="basics">
     <details><summary>回復期にしてはいけないこと</summary><div class="body"><ul><li>一度にたくさん食べる</li><li>早食い（よく噛んでゆっくり）</li><li>肉・乳・小麦・揚げ物</li><li>アルコール・カフェイン</li></ul></div></details>
-    <details><summary>ナッツ・アマニ油・プロテインはいつから？</summary><div class="body"><p>回復3日目以降がおすすめ。<br class="sp">動物性は4日目以降にします。</p></div></details>
+    <details><summary>ナッツ・アマニ油・プロテインはいつから？</summary><div class="body"><ul class="bl"><li>回復3日目以降がおすすめ</li><li>動物性は、4日目以降</li></ul></div></details>
   </div>
+  <aside class="column habit">
+    <p class="col-tag">Habit</p>
+    <h3 class="col-h">断食のあとも、毎日の習慣に</h3>
+    <ul class="bl"><li>1日20〜30mlを、水で割ってちびちび</li><li>朝や食間など、続けやすい時間に</li><li>準備期・回復期も、同じ量</li><li>なくならないよう、余分に購入して置いておくと安心</li></ul>
+  </aside>
 <div class="folio" aria-hidden="true"></div></div>
 </section>
 
@@ -910,77 +926,34 @@ var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelect
 var store={get:function(k,d){try{var v=localStorage.getItem('mana:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem('mana:'+k,JSON.stringify(v))}catch(e){}}};
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function sb(s){return esc(s).replace(/。(?=.)/g,'。<br class="sp">')}
+function bl(s){var p=String(s).split('。').filter(function(x){return x.trim()});if(p.length<2)return sb(s);return '<ul class="bl">'+p.map(function(x){return '<li>'+esc(x.trim())+'</li>'}).join('')+'</ul>'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
 /* ===== data ===== */
 var SECTIONS=[['hero','はじめに'],['toc','もくじ'],['mana','MANA酵素とは'],['plan','2本プラン'],['flow','9日間'],['prep','断食前に'],['drink','断食期'],['recover','回復期'],['meal','献立例'],['rules','ルール'],['qa','Q&A'],['safety','安全'],['record','きろく']];
 var DAYS=[
- {id:'p1',ph:'prep',lab:'準備 1日目',en:'Day 1',t:'ゆるっと整え始める',ml:0,mlt:'MANAはおやすみ',todo:['お水を1.5〜2L飲む','コーヒー・お酒は、お休み中','体重・写真・サイズを記録する','なりたい姿を書き出す'],meal:'玄米や雑穀・味噌汁・納豆や豆腐・野菜・海藻。果物は朝に。',tip:'1週間前から意識するのがおすすめです。急にNGフードをやめると、頭痛が出やすくなります。'},
- {id:'p2',ph:'prep',lab:'準備 2日目',en:'Day 2',t:'食事をととのえる',ml:0,mlt:'MANAはおやすみ',todo:['お水を1.5〜2L','小麦・砂糖・動物性をお休み','回復食の買い出し（大根・梅干し・味噌・玄米か雑穀）','調味料の裏ラベルをチェック'],meal:'まごはやさしいわ＋玄米か雑穀。腹八分目を心がけます。',tip:'無添加の調味料に替える機会です。準備期にもMANAを飲みたい場合は、追加の本数を用意してください。'},
- {id:'p3',ph:'prep',lab:'準備 3日目',en:'Day 3',t:'あしたに備える',ml:0,mlt:'MANAはおやすみ',todo:['夕食は20時までに終える','野菜から食べて、100回噛む','お水を2L以上、用意しておく','明日からの予定をゆるめる'],meal:'お味噌汁と玄米（または雑穀）で十分です。コンビニ・外食はなるべく避けます。',tip:'早めに寝て、体を休ませます。'},
- {id:'f1',ph:'fast',lab:'断食 1日目',en:'Day 4',t:'スタート！',ml:330,todo:['MANA 330mlを水で割って2Lに','15分に1回ちびちび飲む','朝は、飲めるくらいのお白湯と朝日','ふらついたら塩か梅干し'],meal:'MANA水だけ。白湯・ノンカフェインのお茶・ルイボスもOK。',tip:'最も低血糖になりやすい日です。気を抜かず、こまめに飲みます。眠気は「休んでください」というサインです。'},
- {id:'f2',ph:'fast',lab:'断食 2日目',en:'Day 5',t:'からだが切りかわる',ml:330,todo:['MANA 330mlを水で割って2Lに','5分のお散歩','ぬるめのお風呂','7〜8時間ねる（お昼寝もOK）'],meal:'MANA水・白湯・ノンカフェインのお茶。',tip:'冷え、水っぽい便、舌の白さが出ることがあります。つらい時は、無理せず休んでください。'},
- {id:'f3',ph:'fast',lab:'断食 3日目',en:'Day 6',t:'元気が出てくる日',ml:330,todo:['MANA 330mlを水で割って2Lに','ヨガ・瞑想・ジャーナリング','回復食の材料をチェック','今日の気づきをメモ'],meal:'MANA水・白湯。夜までにドリンクを飲み切ります。',tip:'3日目から楽になる人もいます。延長したい場合は、専門家に相談してからにしてください。'},
- {id:'r1',ph:'rec',lab:'回復 1日目',en:'Day 7',t:'スッキリ大根から',ml:10,todo:['スッキリ大根を40分以上かけて','食べたあと1時間以内に、のこりのMANA（約10ml）','玄米・雑穀粥・味噌汁を少量','食べるときはスマホを置く'],meal:'スッキリ大根 → 玄米・雑穀粥（100〜150g）・味噌汁・くたくた野菜スープ。',tip:'お昼〜夜から始めても大丈夫です。それまではMANA水を飲みます。ここで低血糖になる人が多いため、注意してください。'},
- {id:'r2',ph:'rec',lab:'回復 2日目',en:'Day 8',t:'少しずつ戻す',ml:0,mlt:'MANAはおやすみ',todo:['お粥・味噌汁・煮物を通常の1/3〜1/2','6〜7分目でストップ','発酵食品と食物繊維をたっぷり','動物性・小麦・揚げ物はまだお休み'],meal:'お粥・味噌汁1杯・野菜の煮物か和え物を1〜2品。',tip:'便をしっかり出すために、発酵食品と食物繊維をたっぷり。'},
- {id:'r3',ph:'rec',lab:'回復 3日目',en:'Day 9',t:'ふだんの食事へ',ml:0,mlt:'MANAはおやすみ',todo:['まごはやさしいわ＋玄米か雑穀で腹8分目','ナッツ・アマニ油・プロテインはここから','動物性は4日目以降に','MANAを続けたい人は、1日20〜30mlを水で薄めて'],meal:'やわらかめの玄米・雑穀ごはん＋まごはやさしいわ。',tip:'体重で一喜一憂しないでください。食べ始めると増えるのは普通のことです。動いて、出して、整えます。'}
+ {id:'p1',ph:'prep',lab:'準備 1日目',en:'Day 1',t:'ゆるっと整え始める',ml:25,mlt:'MANA 20〜30ml',todo:['MANA 20〜30mlを水で割って飲む','お水を1.5〜2L飲む','コーヒー・お酒は、お休み中','体重・写真・サイズを記録する','なりたい姿を書き出す'],meal:'玄米や雑穀・味噌汁・納豆や豆腐・野菜・海藻。果物は朝に。',tip:'1週間前から意識するのがおすすめ。急にNGフードをやめると、頭痛が出やすくなる'},
+ {id:'p2',ph:'prep',lab:'準備 2日目',en:'Day 2',t:'食事をととのえる',ml:25,mlt:'MANA 20〜30ml',todo:['MANA 20〜30mlを水で割って飲む','お水を1.5〜2L','小麦・砂糖・動物性をお休み','回復食の買い出し（大根・梅干し・味噌・玄米か雑穀）','調味料の裏ラベルをチェック'],meal:'まごはやさしいわ＋玄米か雑穀。腹八分目を心がけます。',tip:'無添加の調味料に替える機会。MANAは、水で割って少しずつ'},
+ {id:'p3',ph:'prep',lab:'準備 3日目',en:'Day 3',t:'あしたに備える',ml:25,mlt:'MANA 20〜30ml',todo:['MANA 20〜30mlを水で割って飲む','夕食は20時までに終える','野菜から食べて、100回噛む','お水を2L以上、用意しておく','明日からの予定をゆるめる'],meal:'お味噌汁と玄米（または雑穀）で十分です。コンビニ・外食はなるべく避けます。',tip:'早めに寝て、体を休ませる'},
+ {id:'f1',ph:'fast',lab:'断食 1日目',en:'Day 4',t:'スタート！',ml:300,todo:['MANA 300mlを水で割って2Lに（330mlまで増やしてOK）','15分に1回ちびちび飲む','朝は、飲めるくらいのお白湯と朝日','ふらついたら塩か梅干し'],meal:'MANA水だけ。白湯・ノンカフェインのお茶・ルイボスもOK。',tip:'最も低血糖になりやすい日。こまめに飲む。眠気は「休んで」のサイン'},
+ {id:'f2',ph:'fast',lab:'断食 2日目',en:'Day 5',t:'からだが切りかわる',ml:300,todo:['MANA 300mlを水で割って2Lに（330mlまで増やしてOK）','5分のお散歩','ぬるめのお風呂','7〜8時間ねる（お昼寝もOK）'],meal:'MANA水・白湯・ノンカフェインのお茶。',tip:'冷え、水っぽい便、舌の白さが出ることがある。つらい時は、無理せず休む'},
+ {id:'f3',ph:'fast',lab:'断食 3日目',en:'Day 6',t:'元気が出てくる日',ml:300,todo:['MANA 300mlを水で割って2Lに（330mlまで増やしてOK）','ヨガ・瞑想・ジャーナリング','回復食の材料をチェック','今日の気づきをメモ'],meal:'MANA水・白湯。夜までにドリンクを飲み切ります。',tip:'3日目から楽になる人もいる。延長したい場合は、専門家に相談してから'},
+ {id:'r1',ph:'rec',lab:'回復 1日目',en:'Day 7',t:'スッキリ大根から',ml:25,mlt:'MANA 20〜30ml',todo:['スッキリ大根を40分以上かけて','食べたあと1時間以内に、MANA 20〜30ml（水で割って）','玄米・雑穀粥・味噌汁を少量','食べるときはスマホを置く'],meal:'スッキリ大根 → 玄米・雑穀粥（100〜150g）・味噌汁・くたくた野菜スープ。',tip:'お昼〜夜から始めても大丈夫。それまではMANA水。ここで低血糖になる人が多いため、注意'},
+ {id:'r2',ph:'rec',lab:'回復 2日目',en:'Day 8',t:'少しずつ戻す',ml:25,mlt:'MANA 20〜30ml',todo:['MANA 20〜30mlを水で割って飲む','お粥・味噌汁・煮物を通常の1/3〜1/2','6〜7分目でストップ','発酵食品と食物繊維をたっぷり','動物性・小麦・揚げ物はまだお休み'],meal:'お粥・味噌汁1杯・野菜の煮物か和え物を1〜2品。',tip:'便をしっかり出すために、発酵食品と食物繊維をたっぷり。'},
+ {id:'r3',ph:'rec',lab:'回復 3日目',en:'Day 9',t:'ふだんの食事へ',ml:25,mlt:'MANA 20〜30ml',todo:['MANA 20〜30mlを水で割って飲む','まごはやさしいわ＋玄米か雑穀で腹8分目','ナッツ・アマニ油・プロテインはここから','動物性は4日目以降に','断食のあとも、毎日20〜30mlをちびちび（毎日の習慣に）'],meal:'やわらかめの玄米・雑穀ごはん＋まごはやさしいわ。',tip:'体重で一喜一憂しない。食べ始めると増えるのは、普通のこと。動いて、出して、整える'}
 ];
-var TOTAL=1000;
+var TOTAL=1050;
 var PREP=[['p-weigh','体重・体脂肪を測った'],['p-photo','全身と顔の写真を撮った（前・横・後ろ）'],['p-size','ウエスト・太もも・二の腕を測った'],['p-wish','なりたい姿を書き出した'],['p-salt','塩・梅干し・味噌・アマニ油をそろえた'],['p-water','良質なお水を2L以上用意した'],['p-food','回復食の材料を買った'],['p-caf','カフェイン・お酒を減らし始めた'],['p-warm','腹巻・湯たんぽなど温め用意をした'],['p-plan','予定をゆるめて、ひとりの時間をつくった']];
-var NG=[['白砂糖','家にある場合は処分しましょう。やめられない場合は、依存のサインです。三温糖もNGです。'],['白い糖質','白米・小麦のパン・甘いお菓子。血糖値が乱高下して、気分の浮き沈みや食後の眠気のもとに。'],['肉・乳','消化に時間がかかります。準備と回復の間は、お魚や豆類を選びます。'],['油もの','マーガリン・ショートニング・揚げ油・安い植物油脂は、準備と回復の間はお休みします。'],['添加物','裏のラベルをチェック。「/」以降が添加物。加工肉・漬物・練り物は3大添加物食品。'],['カフェイン','断食中に頭痛が出やすくなります。毎日3杯以上飲む人は、1週間前から少しずつ減らします。']];
+var NG=[["白砂糖", "家にある場合は、処分。やめられない場合は、依存のサイン。三温糖もNG"], ["白い糖質", "白米・小麦のパン・甘いお菓子。血糖値が乱高下し、気分の浮き沈みや食後の眠気のもとに"], ["肉・乳", "消化に時間がかかる。準備と回復の間は、お魚や豆類を選ぶ"], ["油もの", "マーガリン・ショートニング・揚げ油・安い植物油脂。準備と回復の間は、お休み"], ["添加物", "裏のラベルをチェック。「/」以降が添加物。加工肉・漬物・練り物は、とくに多い"], ["カフェイン", "断食中に頭痛が出やすくなる。毎日3杯以上飲む人は、1週間前から少しずつ減らす"]];
 var MAHA=[['ま','まめ類','納豆・豆腐・味噌・大豆。タンパク質、ビタミンB群、マグネシウム、イソフラボン。'],['ご','ごま・ナッツ','ミネラルが豊富。マグネシウム、カルシウム、鉄、亜鉛。'],['は','発酵食品','無添加の漬物・味噌・納豆・植物性ヨーグルト・麹。腸内環境を意識した食べものだよ。'],['や','野菜','旬の野菜がおすすめです。体が冷えやすい方は、温野菜を積極的にとります。ビタミン・ミネラルが豊富です。'],['さ','魚','断食の前後は避けて。じゃこ・しらすなら準備食でOK。手のひらより小さいものを。'],['し','しいたけ・きのこ','食物繊維、カリウム、ビタミンB群。免疫力アップ。'],['い','いも類','山芋・里芋などネバネバ系がおすすめ。じゃがいもばっかりは△。'],['わ','わかめ・海藻','めかぶ・わかめ・昆布・のり・ひじき。食物繊維と整腸作用。']];
-var RULES=[['準備と回復食にこだわる','夕食は20時まで。野菜から食べて、100回噛みます。体が冷えやすい方は、無理に生野菜をたくさん食べなくて大丈夫です。加熱した温野菜も積極的にとりましょう。コンビニ・外食は基本NG。自炊がおすすめです。'],['NGフード・タバコ・お酒は×','何を食べたらよいかわからない時は、具だくさんのお味噌汁がおすすめです。お豆腐やお揚げなど、タンパク質も入れてください。つくれない時は、和食の定食でも大丈夫です。'],['お水にこだわって、2L以上飲む','体の約60%はお水です。どんな質のお水かも、大切にしてください。水道水は煮沸してもおすすめしません。浄水器は、なるべくこだわったものを選ぶと安心です。'],['体を温める','断食中は、いつも以上に体が冷えやすくなります。寒く感じるのは、当たり前のことです。腹巻や温かい飲みもので、体を温めてください。'],['しっかり寝る。お昼寝もおすすめ','7〜8時間以上寝ましょう。眠くなったら、お昼寝もおすすめです。寝ている間に、体をゆっくり休ませます。'],['朝日をあびる＆朝のお白湯','朝の光をあびると、体内時計が整いやすくなります。お白湯は、熱々ではなく、飲める温度で。']];
+var RULES=[["準備と回復食にこだわる", "夕食は20時まで。野菜から食べて、100回噛む。体が冷えやすい方は、無理に生野菜をたくさん食べなくて大丈夫。加熱した温野菜も積極的にとる。コンビニ・外食は基本NG。自炊がおすすめ"], ["NGフード・タバコ・お酒は×", "何を食べたらよいかわからない時は、具だくさんのお味噌汁。お豆腐やお揚げなど、タンパク質も入れる。つくれない時は、和食の定食でも大丈夫"], ["お水にこだわって、2L以上飲む", "体の約60%はお水。どんな質のお水かも大切に。水道水は、煮沸してもおすすめしない。浄水器は、なるべくこだわったものを選ぶ"], ["体を温める", "断食中は、いつも以上に体が冷えやすい。寒く感じるのは、当たり前。腹巻や温かい飲みもので、体を温める"], ["しっかり寝る。お昼寝もおすすめ", "7〜8時間以上寝る。眠くなったら、お昼寝もおすすめ。寝ている間に、体をゆっくり休ませる"], ["朝日をあびる＆朝のお白湯", "朝の光を浴びると、体内時計が整いやすい。お白湯は、熱々ではなく、飲める温度で"]];
 var RECS=[
- ['回復 1日目','スッキリ大根から','低血糖に注意',['1食目はスッキリ大根かお粥（白米以外がおすすめ）','お粥は100〜150g、くたくた野菜スープも少量','食べたあと1時間以内に、のこりのMANA（約10ml）','お昼〜夜から始めても大丈夫です。それまではMANA水を飲みます']],
+ ['回復 1日目','スッキリ大根から','低血糖に注意',['1食目はスッキリ大根かお粥（白米以外がおすすめ）','お粥は100〜150g、くたくた野菜スープも少量','食べたあと1時間以内に、MANA 20〜30ml（水で割って）','お昼〜夜から始めても大丈夫です。それまではMANA水を飲みます']],
  ['回復 2日目','少しずつ戻す','腹6〜7分目',['お粥・味噌汁・野菜の煮物か和え物','量は通常の1/3〜1/2','発酵食品と食物繊維をたっぷり','オートミールの大根味噌粥も、消化にやさしくておすすめ']],
  ['回復 3日目','ふだんの食事へ','「まごはやさしいわ」',['やわらかめの玄米・雑穀ごはん＋まごはやさしいわ','腹8分目を目安に','ナッツ・アマニ油・プロテインはここから','動物性はせめて4日目以降、刺身も4日目ごろから']]
 ];
 var RECR=['体重','体脂肪率','ウエスト','太もも','二の腕','お肌','便通','味覚','気持ち','不調・悩み'];
-var QA=[
- ['basic','初めてでも大丈夫？','はじめての方は、体調と予定をみて、無理のない日数から始めます。3日間（72時間）が目安です。不安な場合は、16〜24時間の短い期間から体験してください。「◯日間やる」より「どんな自分でいたいか」を考えると、より楽しめます。'],
- ['basic','MANA酵素2本で何日できる？','1本500mlなら2本で1,000ml。メーカー目安の1日330mlなら、断食3日（990ml）にちょうどです。準備や回復でもMANAを飲みたい場合は、追加が必要です。体格が大きい方・男性は多めに必要なため、足りないと思ったら早めに相談してください。'],
- ['basic','MANAの原液はそのまま飲んでいい？','ふだんは水で割って、ちびちび飲みます。原液を少し飲むのは、めまいなど低血糖のサインが出た時だけです。'],
- ['basic','延長したくなった！','延長したくなったら、体調と予定をみて、必ず専門家に相談してください。ドリンクの追加が必要になるため、早めにご連絡ください。'],
- ['basic','仕事や学校は続けられる？','続けられます。予定がある日は気が紛れて、空腹を感じにくい人が多いです。激しい運動は控えめにしてください。お休みの日に、ジャーナリングや瞑想をする人もいます。'],
- ['basic','どれくらい体重が減るの？','体重の変化には個人差があります。水分で増減する分も多いため、数字より、体の軽さや食べ方の変化に注目してください。'],
- ['basic','どれくらいの頻度でできる？','2〜3ヶ月に1回くらいが目安。次のファスティングまで、最低でも1ヶ月は空けてください。体調と相談しながら、ゆっくり続けます。'],
- ['basic','ドリンクを飲み忘れた！','いちばん気をつけたいのは低血糖。100%のフルーツジュースや甘酒を、水で薄めながらこまめに飲んでください。'],
- ['basic','ドリンクが余った','回復期も引き続き飲みます。夜に20〜30mlを飲むのもおすすめです。1ヶ月以内に飲み切ってください。'],
- ['food','準備食は何日必要？','最低2日〜、できれば3日以上。カフェインをたくさんとっている人は、頭痛が出やすいので長めにするのがおすすめです。1週間前から意識すると、さらに安心です。'],
- ['food','準備食でNGフードを食べてしまった','断食中に頭痛やだるさが出やすくなることがあります。自分を責めないでください。体調に異変があれば、相談してください。'],
- ['food','夜ごはんは何時まで？','準備の最終日は夜8時までに食べ終わるのが理想。どうしても遅くなる時は、消化のいい軽めのものにして、寝る1時間前までには終えます。'],
- ['food','スッキリ大根って何？','回復1日目に食べる特別なレシピです。大根を昆布だしで煮て、梅干しと味噌で味つけします。消化にやさしい、回復食の最初の一品です。'],
- ['food','梅干しがない時は？','クエン酸が入っているものでOK。お酢、レモン、ライム、ゆずなど。味のバランスに、天然塩を少し加えます。'],
- ['food','ナッツ・アマニ油・プロテインはいつから？','回復3日目以降がおすすめ。タンパク質は肝臓と腎臓に負担がかかるので、ゆっくり戻しましょう。'],
- ['food','リバウンドを防ぎたい','断食後も同じ食生活だと、戻りやすくなります。「まごはやさしいわ」の食事にして、食べすぎた次の1食をMANAに置き換える方法もあります。夜だけ糖質オフや、朝だけファスティングもおすすめです。'],
- ['food','外食やコンビニは？','基本は自炊がおすすめです。難しい時は、玄米か雑穀と味噌汁のある和食の定食を選びます。栄養だけでなく、心を満たす食事として楽しんでください。'],
- ['during','何を飲んでいいの？','MANA水、お白湯（熱々ではなく、飲めるくらいの温度で）、ノンカフェインのお茶（ルイボス・麦茶など）。コーヒー・紅茶・緑茶・アルコール・甘い飲みものはお休みします。'],
- ['during','炭酸水はダメ？','胃が刺激されて、空腹を感じやすくなります。無糖でも、断食中は避けてください。'],
- ['during','お水はどんなものがいい？','水道水は煮沸してもNG。ちゃんとした浄水器か、ミネラルウォーターで。pH7以上で、カリウム・マグネシウム・カルシウムが多めのものがおすすめ。温泉水もおすすめです。'],
- ['during','頭痛やだるさが出た','低ナトリウムの時に出やすい症状です。梅干しや天然塩を少しなめてください。ブラックソルトもおすすめです。'],
- ['during','吐き気がする','準備〜断食初日に出やすくて、やせ型の人やふらつきやすい人に多くみられます。ドリンクを15分おきなど、こまめに飲んでください。たいてい半日ほどでおさまります。'],
- ['during','眠気がある','食べていない間は、眠くなることがあります。無理せず休んでください。'],
- ['during','寒い！','断食中は、いつも以上に体が冷えやすくなります。寒く感じるのは、当たり前のことです。厚着、温かい飲みもの、腹巻で温めてください。あたたかい季節に行うのもおすすめです。'],
- ['during','水便やカレーのような便が出る','ふだんと食事がちがうので、出ることがあります。ギトギトしているのは、体の中でつくられる胆汁（消化液）が出ているだけです。ただし、強い腹痛や血が混じる場合は、中断して医師に相談してください。'],
- ['during','便が出ない','食べていないので、出なくても当たり前です。緊張で出にくい人もいます。回復食で、発酵食品と食物繊維をたっぷりとると、出やすくなります。'],
- ['during','宿便って何？','腸にこびりついた便ではなく、胆汁のことです。出る人も出ない人もいるため、気にしすぎなくて大丈夫です。'],
- ['during','口臭や舌の白さが気になる','断食中は、口の中のにおいや、舌の白さが気になることがあります。舌みがきを優しく行い、水分をこまめにとってください。'],
- ['during','口内炎や吹き出物ができた','ふだんと食事がちがうと、出ることがあります。ひどい場合や長引く場合は、中断して相談してください。'],
- ['during','運動してもいい？','息が切れない程度の散歩やヨガがおすすめ。運動習慣がない人は、1日5分からです。太陽を浴びると、ビタミンDもつくられます。'],
- ['during','お風呂・サウナ・岩盤浴は？','断食中はのぼせやすいので、サウナや岩盤浴は避けてください。お風呂はぬるめのお湯でゆっくり。熱いお風呂は要注意。'],
- ['during','美容院・施術はいい？','カラーやパーマは、薬剤の吸収がよくなって肌が荒れることがあるため、避けてください。施術は断食3日目以降がおすすめです。ヨガやシロダーラ、瞑想は相性のよい過ごし方です。'],
- ['during','空腹がつらい','白湯、ハーブティー、MANA水を少しずつ。軽い運動や瞑想で気をそらすのもおすすめです。どうしてもつらい時は、塩を少しなめてください。'],
- ['during','低血糖になりやすいのはいつ？','断食1〜2日目（とくに夜）と、回復1日目の食後。エネルギー摂取が減ったり、準備が足りなかった時、激しい運動やストレスがあった時になりやすくなります。'],
- ['body','避けたほうがいい人は？','妊娠中・授乳中、重い持病、摂食障害の既往、極度のやせ型、18歳未満、体力に不安のある高齢の方は、医師に相談してください。'],
- ['body','薬やサプリは飲んでいい？','サプリは準備〜回復3日目までお休み。お薬は、主治医に確認してください。食べていない時は、薬が効きすぎたり、うまく働かなかったりすることがあります。'],
- ['body','病院や歯医者に行っていい？','麻酔やワクチンなど、血液に何かを入れることは避けてください。回復食のあと5日はあけると安心です。'],
- ['body','生理中でもできる？','体調に合わせてください。理想は、月経が始まったら準備食に入り、終わった翌日から断食を始めることです。めまいや頭痛がひどい時は、回復食へ移ります。'],
- ['body','生理が早い・遅い','食事の変化などで、周期が変わることがあります。一時的なものですが、気になる場合は相談してください。'],
- ['body','中断したほうがいい症状は？','激しい頭痛やめまいが続く、吐き気が強い、極度の脱力感、動悸、意識がもうろうとする時。無理は禁物。回復食に移るか、医師に相談してください。'],
- ['body','体重があまり落ちない','水分が体にたまっている可能性があります。月経前は体が水分をためこむため、変化が少ないこともあります。'],
- ['body','一気に体重が増えた','食べ始めると体重が増えるのは、普通のことです。大切なのは、便や尿をしっかり出すことです。発酵食品をとって、体を動かします。'],
- ['body','筋肉量が減った？','断食中の体組成計は、水分量が少ないせいで変な数値が出ることがあるので、目安程度にしてください。']
-];
+var QA=[["basic", "初めてでも大丈夫？", ["体調と予定をみて、無理のない日数から", "目安は3日間（72時間）", "不安な場合は、16〜24時間の短い期間から体験", "「何日やるか」より「どんな自分でいたいか」を考える"]], ["basic", "MANA酵素2本で何日できる？", ["1本500ml × 2本 ＝ 1,000ml", "準備期・回復期：1日20〜30ml", "断食期：1日300ml（330mlまで増やしてOK）", "合計は約1,050ml。2本（1,000ml）だと、少し足りない", "余分に1本あると安心", "体格が大きい方・男性は、多めに必要"]], ["basic", "MANAの原液はそのまま飲んでいい？", ["ふだんは水で割って、ちびちび飲む", "原液を少し飲むのは、めまいなど低血糖のサインが出た時だけ"]], ["basic", "延長したくなった！", ["体調と予定をみて、必ず専門家に相談", "ドリンクの追加が必要になるため、早めに連絡"]], ["basic", "仕事や学校は続けられる？", ["続けられる", "予定がある日は気が紛れて、空腹を感じにくい人が多い", "激しい運動は控えめに", "お休みの日は、ジャーナリングや瞑想もおすすめ"]], ["basic", "どれくらい体重が減るの？", ["体重の変化には個人差あり", "水分で増減する分も多い", "数字より、体の軽さや食べ方の変化に注目"]], ["basic", "どれくらいの頻度でできる？", ["2〜3ヶ月に1回が目安", "次のファスティングまで、最低1ヶ月はあける", "体調と相談しながら、ゆっくり続ける"]], ["basic", "ドリンクを飲み忘れた！", ["いちばん注意したいのは低血糖", "100%のフルーツジュースや甘酒を、水で薄めてこまめに飲む"]], ["basic", "ドリンクが余った", ["断食後も、毎日20〜30mlをちびちび飲むのがおすすめ", "朝や食間など、続けやすい時間に", "賞味期限までに飲み切る"]], ["food", "準備食は何日必要？", ["最低2日、できれば3日以上", "カフェインが多い人は頭痛が出やすいため、長めがおすすめ", "1週間前から意識すると、さらに安心"]], ["food", "準備食でNGフードを食べてしまった", ["断食中に頭痛やだるさが出やすくなる場合あり", "自分を責めない", "体調に異変があれば、相談"]], ["food", "夜ごはんは何時まで？", ["準備の最終日は、夜8時までに食べ終わるのが理想", "遅くなる場合は、消化のよい軽めのものを", "寝る1時間前までには終える"]], ["food", "スッキリ大根って何？", ["回復1日目に食べる特別なレシピ", "大根を昆布だしで煮て、梅干しと味噌で味つけ", "消化にやさしい、回復食の最初の一品"]], ["food", "梅干しがない時は？", ["クエン酸を含むものでOK", "お酢、レモン、ライム、ゆずなど", "天然塩を少し加えて、味を調える"]], ["food", "ナッツ・アマニ油・プロテインはいつから？", ["回復3日目以降がおすすめ", "タンパク質は肝臓と腎臓に負担がかかるため、ゆっくり戻す"]], ["food", "リバウンドを防ぎたい", ["断食後も同じ食生活だと、戻りやすい", "「まごはやさしいわ」の食事にする", "食べすぎた次の1食を、MANAに置き換える方法も", "夜だけ糖質オフ、朝だけファスティングもおすすめ"]], ["food", "外食やコンビニは？", ["基本は自炊がおすすめ", "難しい時は、玄米か雑穀と味噌汁のある和食の定食", "栄養だけでなく、心を満たす食事として楽しむ"]], ["during", "何を飲んでいいの？", ["OK：MANA水、お白湯（熱々ではなく、飲める温度）、ノンカフェインのお茶（ルイボス・麦茶など）", "お休み：コーヒー・紅茶・緑茶・アルコール・甘い飲みもの"]], ["during", "炭酸水はダメ？", ["胃が刺激されて、空腹を感じやすくなる", "無糖でも、断食中は避ける"]], ["during", "お水はどんなものがいい？", ["水道水は、煮沸してもNG", "浄水器かミネラルウォーターを使う", "pH7以上で、カリウム・マグネシウム・カルシウムが多めのものがおすすめ", "温泉水もおすすめ"]], ["during", "頭痛やだるさが出た", ["低ナトリウムの時に出やすい症状", "梅干しや天然塩を少しなめる", "ブラックソルトもおすすめ"]], ["during", "吐き気がする", ["準備〜断食初日に出やすい", "やせ型の人やふらつきやすい人に多い", "ドリンクを15分おきなど、こまめに飲む", "たいてい半日ほどでおさまる"]], ["during", "眠気がある", ["食べていない間は、眠くなることがある", "無理せず休む"]], ["during", "寒い！", ["断食中は、いつも以上に体が冷えやすい", "寒く感じるのは、当たり前", "厚着、温かい飲みもの、腹巻で温める", "あたたかい季節に行うのもおすすめ"]], ["during", "水便やカレーのような便が出る", ["ふだんと食事がちがうため、出ることがある", "ギトギトしているのは、体の中でつくられる胆汁（消化液）", "強い腹痛や血が混じる場合は、中断して医師に相談"]], ["during", "便が出ない", ["食べていないので、出なくても当たり前", "緊張で出にくい人もいる", "回復食で発酵食品と食物繊維をとると、出やすくなる"]], ["during", "宿便って何？", ["腸にこびりついた便ではなく、胆汁のこと", "出る人も出ない人もいる", "気にしすぎなくて大丈夫"]], ["during", "口臭や舌の白さが気になる", ["断食中に気になることがある", "舌みがきを優しく行う", "水分をこまめにとる"]], ["during", "口内炎や吹き出物ができた", ["ふだんと食事がちがうと、出ることがある", "ひどい場合や長引く場合は、中断して相談"]], ["during", "運動してもいい？", ["息が切れない程度の散歩やヨガがおすすめ", "運動習慣がない人は、1日5分から", "太陽を浴びると、ビタミンDもつくられる"]], ["during", "お風呂・サウナ・岩盤浴は？", ["のぼせやすいため、サウナや岩盤浴は避ける", "お風呂は、ぬるめのお湯でゆっくり", "熱いお風呂は要注意"]], ["during", "美容院・施術はいい？", ["カラーやパーマは、薬剤の吸収がよくなり、肌が荒れることがあるため避ける", "施術は、断食3日目以降がおすすめ", "ヨガ、シロダーラ、瞑想は相性がよい"]], ["during", "空腹がつらい", ["白湯、ハーブティー、MANA水を少しずつ", "軽い運動や瞑想で気をそらすのもおすすめ", "どうしてもつらい時は、塩を少しなめる"]], ["during", "低血糖になりやすいのはいつ？", ["断食1〜2日目（とくに夜）", "回復1日目の食後", "エネルギー摂取が減った時、準備が足りなかった時", "激しい運動やストレスがあった時"]], ["body", "避けたほうがいい人は？", ["妊娠中・授乳中", "重い持病がある", "摂食障害の既往がある", "極度のやせ型", "18歳未満", "体力に不安のある高齢の方", "上記の方は、医師に相談"]], ["body", "薬やサプリは飲んでいい？", ["サプリは、準備〜回復3日目までお休み", "お薬は、主治医に確認", "食べていない時は、薬が効きすぎたり、うまく働かなかったりすることがある"]], ["body", "病院や歯医者に行っていい？", ["麻酔やワクチンなど、血液に何かを入れることは避ける", "回復食のあと5日はあけると安心"]], ["body", "生理中でもできる？", ["体調に合わせる", "理想は、月経が始まったら準備食に入り、終わった翌日から断食", "めまいや頭痛がひどい時は、回復食へ移る"]], ["body", "生理が早い・遅い", ["食事の変化などで、周期が変わることがある", "一時的なものだが、気になる場合は相談"]], ["body", "中断したほうがいい症状は？", ["激しい頭痛やめまいが続く", "吐き気が強い", "極度の脱力感", "動悸", "意識がもうろうとする", "無理は禁物。回復食に移るか、医師に相談"]], ["body", "体重があまり落ちない", ["水分が体にたまっている可能性", "月経前は体が水分をためこみ、変化が少ないことも"]], ["body", "一気に体重が増えた", ["食べ始めると体重が増えるのは、普通のこと", "大切なのは、便や尿をしっかり出すこと", "発酵食品をとって、体を動かす"]], ["body", "筋肉量が減った？", ["断食中の体組成計は、水分量が少ないため、変な数値が出ることがある", "目安程度に見る"]]];
 var CATS=[['all','ぜんぶ'],['basic','はじめに'],['food','準備・回復'],['during','断食中'],['body','からだ・安全']];
 
 /* ===== state ===== */
@@ -1047,7 +1020,7 @@ function renderDays(){
   dayTrack.innerHTML=DAYS.map(function(d){
     var items=d.todo.map(function(t,i){var k=d.id+'-'+i;return '<label class="chk"><input type="checkbox" data-ck="'+k+'"'+(checks[k]?' checked':'')+'><span>'+esc(t)+'</span></label>'}).join('');
     var done=doneDays.indexOf(d.id)>-1;
-    return '<article class="day" aria-label="'+esc(d.lab)+'"><div class="day-h '+d.ph+'"><small>'+d.en+' / 9</small><h3>'+esc(d.lab)+'　'+esc(d.t)+'</h3><span class="ml">'+(d.ml?'MANA '+d.ml+' ml':(d.mlt||'MANA のこりがあれば'))+'</span></div><div class="day-b">'+items+'</div><div class="day-m"><b>ごはん</b>　'+sb(d.meal)+'</div><div class="day-m" style="background:var(--terra-tint);color:var(--on-terra-tint);margin-bottom:0">'+sb(d.tip)+'</div><div class="day-f"><button type="button" class="done-btn" data-day="'+d.id+'" aria-pressed="'+done+'">'+(done?'できた！':'この日ができた')+'</button></div></article>';
+    return '<article class="day" aria-label="'+esc(d.lab)+'"><div class="day-h '+d.ph+'"><small>'+d.en+' / 9</small><h3>'+esc(d.lab)+'　'+esc(d.t)+'</h3><span class="ml">'+(d.mlt||(d.ml?'MANA '+d.ml+' ml':'MANA のこりがあれば'))+'</span></div><div class="day-b">'+items+'</div><div class="day-m"><b>ごはん</b>　'+sb(d.meal)+'</div><div class="day-m" style="background:var(--terra-tint);color:var(--on-terra-tint);margin-bottom:0">'+bl(d.tip)+'</div><div class="day-f"><button type="button" class="done-btn" data-day="'+d.id+'" aria-pressed="'+done+'">'+(done?'できた！':'この日ができた')+'</button></div></article>';
   }).join('');
   dayApi.build();paintDots();
 }
@@ -1087,7 +1060,7 @@ $('#daikon').addEventListener('change',function(e){var c=e.target.closest('[data
 $$('#daikon [data-ck]').forEach(function(c){c.checked=!!checks[c.getAttribute('data-ck')]});
 
 /* ===== NG list / maha ===== */
-$('#ng').innerHTML=NG.map(function(n){return '<details><summary>'+esc(n[0])+'</summary><div class="body"><p>'+sb(n[1])+'</p></div></details>'}).join('');
+$('#ng').innerHTML=NG.map(function(n){return '<details><summary>'+esc(n[0])+'</summary><div class="body">'+bl(n[1])+'</div></details>'}).join('');
 var mk=$('#mahaKeys'),mo=$('#mahaOut');
 mk.innerHTML=MAHA.map(function(m,i){return '<button type="button" data-i="'+i+'" aria-pressed="false" aria-label="'+esc(m[1])+'">'+m[0]+'</button>'}).join('');
 function maha(i){$$('button',mk).forEach(function(b,j){b.setAttribute('aria-pressed',j===i)});var m=MAHA[i];mo.innerHTML='<h4>「'+esc(m[0])+'」　'+esc(m[1])+'</h4><p>'+sb(m[2])+'</p>'}
@@ -1113,7 +1086,7 @@ seg.addEventListener('click',function(e){var b=e.target.closest('button');if(b)r
 recShow(0);
 
 /* ===== rules flip ===== */
-$('#rulesList').innerHTML=RULES.map(function(r,i){return '<button type="button" class="rule" aria-pressed="false"><span class="rule-in"><span class="f"><small>Rule</small><strong>'+esc(r[0])+'</strong><small>タップでうらを見る</small></span><span class="b"><b class="bt">'+esc(r[0])+'</b>'+sb(r[1])+'</span></span></button>'}).join('');
+$('#rulesList').innerHTML=RULES.map(function(r,i){return '<button type="button" class="rule" aria-pressed="false"><span class="rule-in"><span class="f"><small>Rule</small><strong>'+esc(r[0])+'</strong><small>タップでうらを見る</small></span><span class="b"><b class="bt">'+esc(r[0])+'</b>'+bl(r[1])+'</span></span></button>'}).join('');
 $('#rulesList').addEventListener('click',function(e){var b=e.target.closest('.rule');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
 
 /* ===== Q&A ===== */
@@ -1124,7 +1097,7 @@ function drawQA(){
   var kw=q.trim().toLowerCase();
   var list=QA.filter(function(x){return (cat==='all'||x[0]===cat)&&(!kw||(x[1]+x[2]).toLowerCase().indexOf(kw)>-1)});
   $('#qaCount').textContent=list.length+'件の質問';
-  $('#qaList').innerHTML=list.length?list.map(function(x){return '<details><summary>'+esc(x[1])+'</summary><div class="a"><div>'+sb(x[2])+'</div></div></details>'}).join(''):'<div class="empty">見つからなかったよ。ちがう言葉で探してみてね。</div>';
+  $('#qaList').innerHTML=list.length?list.map(function(x){return '<details><summary>'+esc(x[1])+'</summary><div class="a"><div><ul class="bl">'+x[2].map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></div></div></details>'}).join(''):'<div class="empty">見つからなかったよ。ちがう言葉で探してみてね。</div>';
 }
 catBox.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cat=b.getAttribute('data-c');$$('button',catBox).forEach(function(x){x.setAttribute('aria-pressed',x===b)});drawQA()});
 $('#qaInput').addEventListener('input',function(e){q=e.target.value;drawQA()});
@@ -1142,7 +1115,7 @@ var MENU=[
  ['準備1日目','玄米や雑穀に、具だくさんのお味噌汁。まずは、動物性・小麦・白砂糖をお休みします。',[['朝','玄米・雑穀ごはん／わかめと豆腐のお味噌汁／納豆／季節の果物'],['昼','玄米・雑穀ごはん／具だくさんのお味噌汁（根菜・お揚げ）／ひじきの煮物'],['夜','玄米・雑穀ごはん／野菜の煮物／豆腐と青菜のお味噌汁／海藻サラダ']],'腹八分目。ひと口100回を目標に、よく噛みます。'],
  ['準備2日目','おかゆを少しずつ。調味料は無添加のものを選びます。',[['朝','玄米・雑穀がゆ／梅干し／きのことねぎのお味噌汁／季節の果物'],['昼','玄米・雑穀ごはん／具だくさんのお味噌汁（大根・人参・お揚げ）／きんぴらごぼう'],['夜','玄米・雑穀ごはん／高野豆腐と野菜の煮物／わかめスープ／温野菜']],'味つけは、うすめに。回復食の買い出しも忘れずに。'],
  ['準備3日目','胃腸を休ませる、軽めの食事に。夕食は20時までに。',[['朝','玄米・雑穀がゆ／お味噌汁／梅干し／季節の果物'],['昼','玄米・雑穀ごはん／具だくさんのお味噌汁／煮豆／野菜のおひたし'],['夜','野菜たっぷりのお味噌汁（お豆腐入り）／玄米・雑穀がゆ／温野菜サラダ']],'夕食は、いつもより軽く。早めに寝て、体を休ませます。'],
- ['回復1日目','いちばん慎重に、ゆっくり少しずつ。お昼〜夜から始めても大丈夫です。',[['朝','お白湯・お水（まだ食べなくてもOK）'],['昼','スッキリ大根（煮汁→梅→大根）40分以上かけて／玄米・雑穀がゆ少量'],['夜','玄米・雑穀がゆ（100〜150g）／具の少ないお味噌汁／くたくた野菜スープ']],'食べたあとは、のこりのMANAを少し。早食い・ドカ食いはNG。'],
+ ['回復1日目','いちばん慎重に、ゆっくり少しずつ。お昼〜夜から始めても大丈夫です。',[['朝','お白湯・お水（まだ食べなくてもOK）'],['昼','スッキリ大根（煮汁→梅→大根）40分以上かけて／玄米・雑穀がゆ少量'],['夜','玄米・雑穀がゆ（100〜150g）／具の少ないお味噌汁／くたくた野菜スープ']],'食べたあとは、MANAを20〜30ml。早食い・ドカ食いはNG。'],
  ['回復2日目','おかずを、ほんの少し足していく日。',[['朝','玄米・雑穀がゆ／具の少ないお味噌汁／梅干し'],['昼','玄米・雑穀がゆ／野菜の煮物（大根・人参）／豆腐'],['夜','玄米・雑穀がゆ／野菜と海藻の和え物／お味噌汁']],'量は、いつもの1/3〜1/2。6〜7分目で止めます。'],
  ['回復3日目','ふだんの食事へ、もうひと息。',[['朝','やわらかめの玄米・雑穀ごはん／わかめと豆腐のお味噌汁／梅干し'],['昼','玄米・雑穀ごはん／具だくさんのお味噌汁／ひじきの煮物／野菜のおひたし'],['夜','玄米・雑穀ごはん／きのこと野菜のお味噌汁／納豆／野菜の煮物']],'腹8分目。ナッツ・アマニ油は、ここから。動物性は4日目以降に。']
 ];
